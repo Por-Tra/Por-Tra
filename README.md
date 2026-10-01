@@ -2,7 +2,7 @@
 
 # PORTRA
 
-### Computer Science Student • Full-Stack Developer • Game Developer
+### Computer Science Student • Software developer • Futur AI engineer
 
 <p>
   <a href="https://por-tra.github.io/">
