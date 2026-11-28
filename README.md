@@ -53,11 +53,12 @@
 class Developer {
     constructor() {
         this.name = "PORTRA";
+        this.real_name = "Lucas Contreras Hodapp";
         this.role = "Computer Science Student";
         this.interests = [
-            "Game Development",
-            "Web Development",
-            "Software Engineering"
+            "Software Engineering",
+            "Challenger",
+            "Aspiring Machine Learning Engineer"
         ];
     }
 
